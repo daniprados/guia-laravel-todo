@@ -26,6 +26,7 @@ Completeu les tasques pendents de cada capítol abans de passar al següent. Els
 - [Consultes amb Eloquent](ampliacio-consultes.MD)
 - [Un gestor de tasques amb Vue](ampliacio-vue.MD)
 - [Els layouts de l’starter kit de Vue](ampliacio-layout.MD)
+- [Primers passos amb Tailwind CSS](ampliacio-tailwind.MD)
 
 ---
 
